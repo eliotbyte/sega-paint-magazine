@@ -1,0 +1,6 @@
+[submodule "engine"]
+	path = engine
+	url = https://github.com/eliotbyte/sega-paint-engine
+[submodule "songs"]
+	path = songs
+	url = https://github.com/eliotbyte/sega-paint-songs
